@@ -1,0 +1,6 @@
+Python Basics
+Variables and Data Types
+Loops and Conditionals
+Functions
+File Handling
+Exception Handling

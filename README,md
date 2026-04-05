@@ -1,0 +1,13 @@
+# Python Assignment – Part 3
+
+## Description
+This project demonstrates file handling, exception handling,
+and simulated API-style data using Python.
+
+## Features
+- Writes content to a text file
+- Reads content safely from a file
+- Handles file-related errors gracefully
+
+## How to Run
+python part3_api_files.py
